@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="side-nav">
+        <h2>KampusFit</h2>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Banner with transparent text overlay -->
+    <section class="banner">
+        <img src="banner.jpg" alt="Students exercising at the gym">
+
+        <div class="banner-text">
+            <h1>KampusFit Club</h1>
+            <p>Stay Active, Stay Healthy, Stay Strong!</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About KampusFit</h2>
+
+        <p>
+            KampusFit Club is a student fitness club that encourages
+            students to maintain a healthy and active lifestyle.
+            We provide fun activities, workout sessions and fitness
+            programmes for all UMT students.
+        </p>
+
+        <p>
+            Whether you are a beginner or an experienced athlete,
+            everyone is welcome to join our fitness community!
+        </p>
+    </section>
+
+    <!-- Coach Profile Card -->
+    <section id="coach" class="section">
+        <h2>Meet Our Coach</h2>
+
+        <div class="profile-card">
+            <img src="coach.jpg" alt="Fitness coach">
+
+            <h3>Adam Hakimi</h3>
+            <p class="coach-title">Professional Fitness Coach</p>
+
+            <p>
+                Adam is a passionate fitness coach who helps students
+                improve their strength, stamina and overall health.
+            </p>
+
+            <!-- Social Media Links -->
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                <a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+            </div>
+
+            <a href="#join" class="contact-btn">Contact</a>
+        </div>
+    </section>
+
+    <section id="join" class="section">
+        <h2>Join KampusFit Today!</h2>
+
+        <div class="form-background">
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <p id="progressText">0% Completed</p>
+            <p id="progressMessage"></p>
+
+            <!-- Membership Form -->
+            <form id="membershipForm">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your e-mail" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number" required>
+
+                <label for="activity">Preferred Activity:</label>
+                <select id="activity" name="activity" required>
+                    <option value="">-- Select Activity --</option>
+                    <option value="Yoga">Yoga</option>
+                    <option value="Running">Running</option>
+                    <option value="Gym Workout">Gym Workout</option>
+                    <option value="Zumba">Zumba</option>
+                </select>
+
+                <button type="submit">Submit Registration</button>
+
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 KampusFit Club. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerB.js"></script>
+
+</body>
+</html>

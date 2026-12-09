@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+
+    <!-- ERROR IDENTIFICATION FROM THE ORIGINAL CODE
+    Error 1 (Line 8): Banner position was static instead of relative.
+    Error 2 (Line 12): Background used rgb instead of rgba transparency.
+    Error 3 (Line 39): Used "slides" instead of "slide".
+    Error 4 (Line 45): Incorrect array index; should use slideIndex - 1.
+    Error 5 (Line 46): Called showSlides() immediately inside setTimeout.
+    Error 6 (Line 51): Used "Join" instead of the correct ID "join".
+    Error 7 (Line 54): Progress width was missing the percentage unit.
+    Error 8 (Line 58): Missing "." before the collapsible class selector.
+    Error 9 (Line 61): Used assignment "=" instead of comparison "===".
+    -->
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="side-nav">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main class="main-content">
+
+        <!-- IMAGE BANNER WITH TRANSPARENT TEXT -->
+        <section id="home" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+
+            <h1 class="banner-text">
+                EcoKampus Volunteer Day
+            </h1>
+        </section>
+
+        <!-- AUTOMATIC SLIDESHOW -->
+        <section id="gallery" class="section">
+            <h2>Volunteer Activities</h2>
+
+            <div class="slideshow-container">
+
+                <div class="slide fade">
+                    <img src="photo1.jpg" alt="Beach clean-up">
+                    <div class="caption">Beach Clean-up</div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="photo2.jpg" alt="Tree planting">
+                    <div class="caption">Tree Planting</div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="photo3.jpg" alt="Recycling booth">
+                    <div class="caption">Recycling Booth</div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- VOLUNTEER REGISTRATION PROGRESS -->
+        <section id="registration" class="section">
+            <h2>Volunteer Registration Progress</h2>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+
+            <p id="progress-text">0% Completed</p>
+
+            <button id="join">Join as Volunteer</button>
+
+            <button id="reset">Reset</button>
+
+            <p id="full-message"></p>
+        </section>
+
+        <!-- FAQ COLLAPSIBLE SECTION -->
+        <section id="faq" class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible">
+                Who can join?
+            </button>
+
+            <div class="content">
+                <p>All UMT students are welcome to join the event.</p>
+            </div>
+
+            <button class="collapsible">
+                What should I bring?
+            </button>
+
+            <div class="content">
+                <p>
+                    Volunteers should bring drinking water,
+                    comfortable clothing and personal necessities.
+                </p>
+            </div>
+
+            <button class="collapsible">
+                Is there any registration fee?
+            </button>
+
+            <div class="content">
+                <p>
+                    No. Participation in the EcoKampus Volunteer
+                    Day is completely free.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 EcoKampus Volunteer Day</p>
+    </footer>
+
+    <script src="lab7_ExerA.js"></script>
+
+</body>
+</html>

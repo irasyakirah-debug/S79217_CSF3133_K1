@@ -1,0 +1,242 @@
+
+/* GENERAL STYLING */
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* SIDE NAVIGATION */
+.side-nav {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 160px;
+    background-color: #333;
+    padding: 10px;
+    border-radius: 0 10px 10px 0;
+    z-index: 100;
+}
+
+.side-nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 5px;
+    text-align: center;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.side-nav a:hover {
+    background-color: #e0e2da;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    margin-left: 180px;
+    padding: 20px;
+}
+
+/* IMAGE BANNER AND TRANSPARENT TEXT */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 300px;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px 25px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    background-color: rgb(217, 230, 214);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+    text-align: center;
+    color: #287a42;
+    margin-bottom: 20px;
+}
+
+/* AUTOMATIC SLIDESHOW */
+.slideshow-container {
+    position: relative;
+    max-width: 800px;
+    height: 350px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+.fade {
+    animation: fadeEffect 1s;
+}
+
+@keyframes fadeEffect {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* PROGRESS BAR */
+.progress-container {
+    width: 100%;
+    height: 25px;
+    background-color: #c0c2bc;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #f7f9f7;
+    border-radius: 15px;
+    transition: width 0.4s;
+}
+
+#progress-text {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+button {
+    padding: 12px 20px;
+    margin: 8px 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #287a42;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1d5c31;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* COLLAPSIBLE FAQ */
+.collapsible {
+    width: 100%;
+    text-align: left;
+    background-color: #287a42;
+}
+
+.content {
+    display: none;
+    padding: 15px;
+    background-color: #f1f1f1;
+    line-height: 1.6;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    margin-left: 180px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .side-nav {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        border-radius: 0;
+    }
+
+    .side-nav a {
+        margin: 3px;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    footer {
+        margin-left: 0;
+    }
+
+    .banner {
+        height: 220px;
+    }
+
+    .banner-text {
+        font-size: 20px;
+    }
+
+    .slideshow-container {
+        height: 220px;
+    }
+}
