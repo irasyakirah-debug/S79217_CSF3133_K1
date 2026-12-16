@@ -1,0 +1,236 @@
+
+/* theme css */
+
+/* Bootstrap Theme Variables */
+:root {
+    --bs-primary: #7028D8;
+    --bs-primary-rgb: 112, 40, 216;
+    --bs-body-font-family: 'Poppins', sans-serif;
+    --bs-body-color: #252044;
+
+    --tech-purple: #7028D8;
+    --tech-dark: #28165D;
+    --tech-light: #F4F0FF;
+    --tech-yellow: #FFC629;
+}
+
+/* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: var(--tech-purple);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--tech-yellow) !important;
+    border-bottom: 2px solid var(--tech-yellow);
+}
+
+/* Cart Button */
+.btn-cart {
+    background-color: var(--tech-yellow);
+    color: var(--tech-dark);
+    font-weight: 600;
+    border: none;
+}
+
+.btn-cart:hover {
+    background-color: #e8ad13;
+    color: var(--tech-dark);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(
+        120deg,
+        #32147D,
+        #7028D8
+    );
+
+    color: white;
+    padding: 65px 0;
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero-picture {
+    position: relative;
+    min-height: 230px;
+    background-color: #21114e;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.laptop-screen {
+    width: 55%;
+    height: 125px;
+    border: 12px solid #7028D8;
+    border-radius: 8px;
+    background-color: #bda6ff;
+}
+
+.laptop-base {
+    position: absolute;
+    bottom: 45px;
+    width: 65%;
+    height: 9px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.laptop-sun {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: var(--tech-yellow);
+    border-radius: 50%;
+    top: 25px;
+    right: 40px;
+}
+
+/* Sections */
+.section-padding {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.section-title {
+    color: var(--tech-dark);
+    margin-bottom: 20px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--tech-yellow);
+    margin-top: 10px;
+}
+
+.section-title.text-center::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Product Cards */
+.product-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.product-picture {
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+}
+
+.product-one {
+    background-image: linear-gradient(
+        135deg, #c7a7ff, #7028D8
+    );
+}
+
+.product-two {
+    background-image: linear-gradient(
+        135deg, #ffc629, #8d43ba
+    );
+}
+
+.product-three {
+    background-image: linear-gradient(
+        135deg, #a8b5ff, #29215c
+    );
+}
+
+.product-price {
+    color: var(--tech-purple);
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: var(--tech-yellow);
+    border-color: var(--tech-yellow);
+    color: var(--tech-dark);
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #e8ad13;
+    border-color: #e8ad13;
+    color: var(--tech-dark);
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: var(--tech-light);
+}
+
+/* Form Controls */
+.form-control:focus {
+    border-color: var(--tech-purple);
+    box-shadow: 0 0 0 0.2rem rgba(112, 40, 216, 0.15);
+}
+
+/* Footer */
+.store-footer {
+    background-color: var(--tech-dark);
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+}
+
+.store-footer p {
+    margin-bottom: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 45px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-picture {
+        min-height: 200px;
+    }
+
+}

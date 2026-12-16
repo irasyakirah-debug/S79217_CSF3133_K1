@@ -1,0 +1,255 @@
+
+/* Theme */
+
+/* Bootstrap Theme Variables */
+:root {
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-font-family: 'Poppins', sans-serif;
+    --bs-body-color: #22333B;
+
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+}
+
+/* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: var(--brand-dark);
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.brand-logo {
+    color: var(--brand-accent);
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--brand-accent) !important;
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Custom Button */
+.btn-brand {
+    background-color: var(--brand-accent);
+    color: var(--brand-dark);
+    border: none;
+    font-weight: 600;
+}
+
+.btn-brand:hover {
+    background-color: #dfa12b;
+    color: var(--brand-dark);
+}
+
+/* Hero Carousel */
+.hero-slide {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.slide-one {
+    background-image: linear-gradient(
+        135deg, #0E7490, #0B3C49
+    );
+}
+
+.slide-two {
+    background-image: linear-gradient(
+        135deg, #136f83, #174b62
+    );
+}
+
+.slide-three {
+    background-image: linear-gradient(
+        135deg, #0b5269, #092e42
+    );
+}
+
+.hero-slide h1 {
+    font-weight: 700;
+}
+
+/* Section Styling */
+.section-padding {
+    padding: 65px 0;
+}
+
+.section-title {
+    color: var(--brand-dark);
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: var(--brand-accent);
+    margin-top: 10px;
+}
+
+.section-title.text-center::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sand-bg {
+    background-color: var(--brand-sand);
+}
+
+/* About Illustration */
+.about-picture {
+    position: relative;
+    height: 270px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: linear-gradient(#b9e3e7 55%, #49a5ad 55%);
+}
+
+.sun {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    background: #F2B544;
+    border-radius: 50%;
+    top: 35px;
+    right: 55px;
+}
+
+.mountain {
+    position: absolute;
+    bottom: 70px;
+    left: 30px;
+    width: 200px;
+    height: 120px;
+    background: #0B3C49;
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.sea {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 70px;
+    background: #0E7490;
+}
+
+/* Room Cards */
+.room-card {
+    border: none;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.featured-room {
+    border: 2px solid var(--bs-primary);
+}
+
+.room-picture {
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-one {
+    background-image: linear-gradient(135deg, #8bd1d3, #0E7490);
+}
+
+.room-two {
+    background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-three {
+    background-image: linear-gradient(135deg, #8ab6c4, #0B3C49);
+}
+
+.card-footer {
+    background-color: white;
+}
+
+/* Accordion */
+.accordion-button:not(.collapsed) {
+    background-color: #d7eef0;
+    color: var(--brand-dark);
+}
+
+/* Form */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.15);
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--brand-dark);
+    color: white;
+    padding: 45px 0 25px;
+}
+
+.site-footer h5 {
+    color: var(--brand-accent);
+    margin-bottom: 15px;
+}
+
+.site-footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--brand-accent);
+}
+
+.site-footer hr {
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .hero-slide {
+        min-height: 350px;
+    }
+
+    .hero-slide h1 {
+        font-size: 2.2rem;
+    }
+
+    .section-padding {
+        padding: 45px 0;
+    }
+
+}
