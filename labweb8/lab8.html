@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>FutureTech Solutions</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+    href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #172554;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+
+        .hero {
+            background-color: #dbeafe;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: #172554;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 50px 20px;
+        }
+
+        .section-title {
+            color: #172554;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+
+        .service-box {
+            background-color: #f1f5f9;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .btn-custom {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <a class="navbar-brand" href="#home">
+            FutureTech Solutions
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ml-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- Home Page -->
+    <section class="hero" id="home">
+
+        <div class="container">
+
+            <h1>Welcome to FutureTech Solutions</h1>
+
+            <p class="lead">
+                Innovative IT Solutions for a Better Future
+            </p>
+
+            <p>
+                We provide professional technology solutions
+                to help businesses grow and succeed.
+            </p>
+
+            <a href="#services" class="btn btn-custom">
+                Explore Our Services
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- About Page -->
+    <section class="section" id="about">
+
+        <div class="container">
+
+            <h2 class="section-title text-center">
+                About Us
+            </h2>
+
+            <p class="text-center">
+                FutureTech Solutions is an IT consulting company
+                dedicated to helping businesses improve their
+                technology and digital operations.
+            </p>
+
+            <h4>Our Mission</h4>
+
+            <p>
+                Our mission is to provide reliable, innovative
+                and affordable IT solutions to help businesses
+                achieve their goals.
+            </p>
+
+            <h4>Our Vision</h4>
+
+            <p>
+                To become a trusted technology partner for
+                businesses worldwide.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- Services Page -->
+    <section class="section bg-light" id="services">
+
+        <div class="container">
+
+            <h2 class="section-title text-center">
+                Our Services
+            </h2>
+
+            <div class="row">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-box">
+                        <h5>IT Consulting</h5>
+                        <p>
+                            Providing technology advice and
+                            IT strategies for businesses.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-box">
+                        <h5>Cloud Computing</h5>
+                        <p>
+                            Helping businesses store and
+                            manage data using cloud technology.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-box">
+                        <h5>Cybersecurity</h5>
+                        <p>
+                            Protecting business systems and
+                            information from cyber threats.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-box">
+                        <h5>Software Development</h5>
+                        <p>
+                            Developing software solutions
+                            based on business requirements.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Page -->
+    <section class="section" id="contact">
+
+        <div class="container">
+
+            <h2 class="section-title text-center">
+                Contact Us
+            </h2>
+
+            <p class="text-center">
+                Have questions? Send us a message.
+            </p>
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-8">
+
+                    <form onsubmit="return submitForm()">
+
+                        <div class="form-group">
+                            <label for="name">Name:</label>
+
+                            <input type="text"
+                                class="form-control"
+                                id="name"
+                                placeholder="Enter your name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+
+                            <input type="email"
+                                class="form-control"
+                                id="email"
+                                placeholder="Enter your email"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message:</label>
+
+                            <textarea
+                                class="form-control"
+                                id="message"
+                                rows="4"
+                                placeholder="Enter your message"
+                                required>
+                            </textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="btn btn-custom">
+                            Submit
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; 2026 FutureTech Solutions.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script>
+        function submitForm() {
+
+            alert("Thank you! Your message has been submitted.");
+
+            return false;
+        }
+    </script>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
